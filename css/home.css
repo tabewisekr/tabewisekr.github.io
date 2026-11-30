@@ -81,6 +81,8 @@ h1 em{font-style:normal;color:var(--rose)}
 .slot{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:24px}
 .slot strong{font-size:1.15rem;font-weight:800;line-height:1.5;letter-spacing:-.015em;color:var(--deep);text-wrap:balance}
 .shot-img{display:block;width:100%;height:100%;object-fit:cover}
+.shot-img[hidden]{display:none}
+.screen:has(.shot-img:not([hidden]))::before{display:none}
 .shot figcaption{text-align:center;margin-top:18px;font-weight:700}
 
 /* section heads */
@@ -161,6 +163,7 @@ footer .prep{margin-top:6px;font-size:.95rem}
 .legal-links a:hover{color:var(--rose)}
 footer .small{grid-column:1/-1;font-size:.86rem;line-height:1.7;margin-top:8px}
 footer .legal-links + .small{margin-top:32px;padding-top:22px;border-top:1px solid var(--line-2)}
+footer .updated{margin-top:0}
 
 /* Desktop navigation: links grouped in one soft pill. */
 @media(min-width:961px){
