@@ -1,0 +1,33 @@
+/* Terms and privacy pages */
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#fffbfa;color:#2b0e1e;font:400 17px/1.75 Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a{color:#a8135b}
+a:focus-visible{outline:3px solid #a8135b;outline-offset:3px}
+.wrap{width:100%;max-width:808px;margin:0 auto;padding:0 24px}
+header{background:#fff;border-bottom:1px solid #efdde4}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:78px}
+.logo{display:block;width:166px;height:auto}
+.lang{display:flex;padding:3px;border:1px solid #efdde4;border-radius:999px}
+.lang a{padding:6px 13px;border-radius:999px;font-size:.84rem;font-weight:700;color:#6a4a58;text-decoration:none;white-space:nowrap}
+.lang a[aria-current]{background:#a8135b;color:#fff}
+main.wrap{flex:1;padding-top:40px;padding-bottom:56px}
+.card{background:#fff;border:1px solid #efdde4;border-radius:24px;padding:40px 36px;box-shadow:0 12px 32px rgba(63,10,38,.06)}
+h1,h2{line-height:1.35;letter-spacing:-.02em;color:#3f0a26;text-wrap:balance}
+h1{margin:0 0 16px;font-size:clamp(1.6rem,5vw,2.2rem)}
+h2{margin:0 0 10px;font-size:1.25rem}
+p,li{color:#6a4a58}
+p{margin:0 0 10px}
+.note{margin-top:18px;font-weight:700;color:#850f48}
+section{margin-top:30px;padding-top:28px;border-top:1px solid #efdde4}
+ul{margin:0;padding-left:1.2em}
+li+li{margin-top:8px}
+footer{background:#fbf0f3;border-top:1px solid #efdde4;padding:28px 0;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
+footer a{display:inline-block;padding:9px 0}
+footer p{width:100%;margin:6px 0 0}
+@media(max-width:480px){
+  .wrap{padding:0 16px}
+  .logo{width:140px}
+  main.wrap{padding-top:24px;padding-bottom:36px}
+  .card{padding:28px 20px}
+}
