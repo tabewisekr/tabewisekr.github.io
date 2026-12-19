@@ -237,3 +237,4 @@ footer .updated{margin-top:0}
   .nojs .nav ul{flex-direction:row;flex-wrap:wrap}
   .nojs .nav ul a{padding:10px 12px}
 }
+.social{text-decoration:underline;text-underline-offset:3px}
